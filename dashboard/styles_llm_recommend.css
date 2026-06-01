@@ -1,0 +1,276 @@
+.hidden {
+  display: none !important;
+}
+
+.map-ranking-panel {
+  margin-top: 18px;
+}
+
+.agent-panel-wide {
+  min-width: 0;
+}
+
+.agent-mode-toggle {
+  margin-top: 14px;
+}
+
+.agent-mode-panel {
+  margin-top: 16px;
+}
+
+.agent-status-card {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(23, 76, 68, 0.12);
+  background: rgba(255, 255, 255, 0.76);
+}
+
+.agent-status-card.is-online {
+  background: rgba(219, 233, 228, 0.76);
+}
+
+.agent-status-card.is-offline {
+  background: rgba(255, 245, 235, 0.82);
+  border-color: rgba(187, 63, 42, 0.16);
+}
+
+.agent-status-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.agent-status-head strong {
+  font-size: 16px;
+  color: #173e38;
+}
+
+.agent-status-detail,
+.agent-scope-hint {
+  margin: 8px 0 0;
+  line-height: 1.6;
+  color: #395147;
+}
+
+.agent-scope-hint {
+  font-size: 13px;
+}
+
+.recommend-panel {
+  display: grid;
+  gap: 10px;
+}
+
+.recommend-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.recommend-chip {
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(23, 76, 68, 0.16);
+  background: rgba(255, 255, 255, 0.74);
+  color: #24443c;
+  cursor: pointer;
+  transition: transform 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.recommend-chip:hover {
+  transform: translateY(-1px);
+  background: rgba(219, 233, 228, 0.9);
+  border-color: rgba(23, 76, 68, 0.3);
+}
+
+.free-agent-card {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid rgba(23, 76, 68, 0.1);
+  line-height: 1.65;
+  color: #395147;
+}
+
+.disabled-chat {
+  opacity: 0.78;
+}
+
+.disabled-button {
+  background: linear-gradient(135deg, #6d7b76, #89928f);
+  cursor: not-allowed;
+}
+
+.intensity-drivers {
+  margin-top: 14px;
+}
+
+.intensity-drivers-intro {
+  margin: 6px 0 8px;
+  line-height: 1.55;
+  color: #5a6b65;
+  font-size: 13px;
+}
+
+.intensity-drivers-description {
+  margin: 8px 0 0;
+  line-height: 1.6;
+  color: #395147;
+}
+
+@media (min-width: 1181px) {
+  .map-panel {
+    flex: 1.08;
+  }
+
+  .sidebar {
+    flex: 0.92;
+  }
+}
+
+/* --- Relocated Micro Selected Panel Layout --- */
+.micro-selected-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media (min-width: 769px) {
+  .micro-selected-layout {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.micro-selected-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.spatial-interpretation-col {
+  border-left: none;
+  padding-left: 0;
+}
+
+@media (min-width: 769px) {
+  .spatial-interpretation-col {
+    border-left: 1px solid var(--line);
+    padding-left: 24px;
+  }
+}
+
+/* Accordion collapse styles for ranking panel */
+.ranking-panel.collapsed .ranking-list {
+  display: none;
+}
+
+.ranking-panel.collapsed .accordion-arrow {
+  transform: rotate(-90deg);
+}
+
+.ranking-panel .accordion-arrow {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+/* Spatial Badge styles to ensure they are inline-flex and styled nicely */
+.spatial-badge {
+  display: inline-flex;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.spatial-badge.trend {
+  background: rgba(0, 188, 212, 0.15);
+  color: #00838f;
+}
+
+.spatial-badge.dense {
+  background: rgba(187, 63, 42, 0.15);
+  color: #8f2617;
+}
+
+.spatial-badge.expand {
+  background: rgba(216, 140, 31, 0.15);
+  color: #7a4a05;
+}
+
+.spatial-badge.local {
+  background: rgba(47, 122, 84, 0.15);
+  color: #195d3f;
+}
+
+.spatial-badge.low {
+  background: rgba(94, 101, 93, 0.15);
+  color: #3e443d;
+}
+
+.spatial-textbox {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: rgba(255, 255, 255, 0.72);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 16px 16px 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #314138;
+}
+
+.relative-bar-dot.level-low {
+  left: 20%;
+}
+.relative-bar-dot.level-avg {
+  left: 50%;
+}
+.relative-bar-dot.level-high {
+  left: 80%;
+}
+
+/* --- Micro Mode UI Restructuring Layout --- */
+.layout.mode-micro .sidebar {
+  display: none !important;
+}
+
+.layout.mode-micro .map-panel {
+  flex: 1 !important;
+  width: 100% !important;
+}
+
+.micro-bottom-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 18px;
+  align-items: stretch;
+}
+
+@media (max-width: 1180px) {
+  .micro-bottom-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.micro-bottom-layout .micro-selected-panel,
+.micro-bottom-layout #agentPanel {
+  margin-top: 0 !important;
+  height: 100%;
+}
+
+.layout.mode-micro #agentPanel .agent-controls {
+  grid-template-columns: 1fr;
+}
+
+.agent-selection-info {
+  grid-column: 1 / -1;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.layout.mode-micro #rankingPanel {
+  display: none !important;
+}
+
+
